@@ -1,0 +1,35 @@
+# MATLAB autosaves, workspaces and generated code
+*.asv
+*.m~
+*.autosave
+matlab.mat
+*.mex*
+slprj/
+codegen/
+
+# Temporary files, logs and editor settings
+*.bak
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep input data local pending redistribution review.
+/images/*
+!/images/README.md
+
+# Only publish the canonical tables and aggregate charts.
+# This excludes DenoisingResults.csv, older figures and AllImages/.
+/results/*
+!/results/AllResults.csv
+!/results/AverageResults.csv
+!/results/NoiseLevelResults.csv
+!/results/Comparison.png
+!/results/NoiseLevelComparison.png
